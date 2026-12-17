@@ -6,7 +6,7 @@
 - 🌱 I’m currently learning **Flutter, Laravel, Python**
 - 💻 Interested in **Web Development & Networking**
 - 🔐 Learning **Cybersecurity**
-- 📫 Contact: your-email@example.com
+- 📫 Contact: ninsovantola2006@gmail.com
 
 ---
 
